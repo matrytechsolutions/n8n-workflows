@@ -7,7 +7,7 @@ lead qualification, inbox triage, meeting summaries, and more.
 
 | # | Workflow | Description | Status |
 |---|----------|-------------|--------|
-| 01 | [AI Lead Qualification Bot](01-lead-qualification-bot) | Score inbound leads on budget/intent/fit, route to CRM/Sheet | 🚧 Coming soon |
+| 01 | [AI Lead Qualification Bot](01-lead-qualification-bot) | Score inbound leads on budget/intent/fit, route to CRM/Sheet | ✅ Built |
 | 02 | [Gmail AI Auto-Reply / Inbox Triage](02-gmail-ai-autoreply) | Categorize incoming emails + draft AI reply | 🚧 Coming soon |
 | 03 | [Meeting Summary & Action Items](03-meeting-summary-action-items) | Zoom/Meet transcript → AI summary + action items in Slack/Notion | 🚧 Coming soon |
 | 04 | [LinkedIn Lead Scraper → Google Sheets](04-linkedin-lead-scraper) | Pull + enrich LinkedIn profile data into Sheets | 🚧 Coming soon |
