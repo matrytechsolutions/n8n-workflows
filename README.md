@@ -30,7 +30,7 @@ n8n, OpenAI/Claude API, [other tools per workflow]
 
 ## ❤️ Maintained by Matrytech
 We build production AI apps and automation for startups.
-📅 Book a free consultation: [link]
+📅 Book a free consultation: https://calendly.com/matrytech-info/30min
 🌐 Website: matrytech.com
-💼 LinkedIn: [link]
+💼 LinkedIn: https://www.linkedin.com/company/87437068/
 ✉️ Email: info@matrytech.com
