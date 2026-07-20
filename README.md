@@ -23,6 +23,8 @@ lead qualification, inbox triage, meeting summaries, and more.
 2. Add your credentials
 3. Activate
 
+> ⚠️ **Security note:** These `workflow.json` files are templates — credentials are referenced by name only (never by key/secret), and any account-specific values (spreadsheet IDs, email addresses, etc.) are left as `REPLACE_WITH_...` placeholders. Never commit real API keys, credential IDs, or sheet/document IDs to this repo.
+
 ## 🛠 Built With
 n8n, OpenAI/Claude API, [other tools per workflow]
 

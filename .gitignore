@@ -1,0 +1,10 @@
+# Never commit real credentials, API keys, or secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# OS / editor noise
+.DS_Store
